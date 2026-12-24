@@ -1,0 +1,13 @@
+id,shelf,name,price,weight,style,desc,fixed,customizable,color,accent,type
+london,1,London Viral Cake,750,500g,london,"Dark cocoa sponge, salted caramel and a ganache drip finished with caramel swirls and chocolate shards.",Eggless dark cocoa sponge|Salted caramel|Biscoff crunch|Dark chocolate ganache drip|Caramel rosettes and chocolate shards,yes,#6B3A24,#D08C3F,cake
+tiramisu,1,Classic Tiramisu,850,500g,tiramisu,"Espresso-soaked eggless sponge layered with whipped mascarpone and a cocoa finish.",Espresso-soaked eggless sponge|Whipped mascarpone|Cocoa dust,yes,#C4A574,#4A2A1A,cake
+mango,1,Mango Misu,900,500g,mango,"Alphonso mango cream and mascarpone pillows on an eggless sponge, under a fruit glaze.",Eggless vanilla sponge|Alphonso mango cream|Mascarpone pillows|Mango glaze and fresh cubes,yes,#F6C453,#F29A1F,cake
+cherry,1,Cherry & Litchi Misu,900,500g,cherry,"Litchi mascarpone and a cherry glaze on eggless sponge, topped with glazed cherries.",Eggless sponge|Litchi mascarpone|Cherry glaze|Glazed cherries,yes,#E7A0AE,#9E1428,cake
+thandai,2,Thandai Tres Leches,850,500g,thandai,"Milk sponge soaked in saffron, fennel and cardamom thandai, with pistachio and rose.",Eggless milk sponge|Saffron fennel thandai soak|Saffron cream rosettes|Pistachio slivers and rose petals,yes,#F0D7A4,#C9843A,cake
+fig,2,Fig & Almond Tea Cake,700,500g,fig,"Brown-butter almond crumb with roasted fig, baked under a rustic dome.",Brown butter almond crumb|Roasted fig|Cinnamon crumb dome|Fig slices and roasted almonds,yes,#C9843A,#6B2145,cake
+cookie,2,Butter Choc-Chip Cake,700,500g,cookie,"Brown-butter sponge under a golden cookie dome, studded with dark chocolate chunks.",Brown butter eggless sponge|Vanilla custard|Golden cookie dome|Dark chocolate chunks,yes,#E2B15A,#2E160D,cake
+party,2,Eggless Celebration Cake,899,500g,party,"Vanilla celebration cake with a berry wreath, cream dollops and edible gold.",Eggless vanilla sponge|Whipped cream|Berry wreath|Cream dollops and gold leaf,yes,#F4D5C8,#B0122B,cake
+kunafa,3,Dubai Kunafa Chocolate,400,9 pcs,kunafa,"Crispy kunafa, pistachio cream and milk chocolate. Box of 9 pieces.",Crispy kunafa|Pistachio cream|Milk chocolate|Box of 9 pieces,no,#E7B15A,#3A2418,box
+tin,3,Half n Half Cookie Tin,750,500g,tin,"A 500g tin split between brown-butter chocolate chip and cocoa cookies.",Brown butter chocolate chip cookies|Cocoa cookies|500g tin,no,#E2B15C,#8C6249,box
+brownie,3,Fudgy Confetti Brownies,400,9 pcs,brownie,"Eggless fudge brownies with confetti chocolate. Box of 9 pieces.",Eggless fudge brownie|Confetti chocolate|Box of 9 pieces,no,#5C3317,#2B130B,box
+dip,3,Cookie + Choc Dip,300,Box,dip,"Eggless cookies packed with a warm chocolate dip.",Eggless cookies|Warm chocolate dip|Gift box,no,#E6C07A,#4A2E21,box
